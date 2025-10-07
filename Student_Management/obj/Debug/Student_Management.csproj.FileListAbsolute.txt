@@ -1,0 +1,2 @@
+F:\Github\Student_Management\Student_Management\obj\Debug\Student_Management.csproj.AssemblyReference.cache
+F:\Github\Student_Management\Student_Management\obj\Debug\Student_Management.csproj.CoreCompileInputs.cache
